@@ -43,5 +43,5 @@ if st.button("Predict price"):
         "Neighborhood": neighborhood,
     }])
     price = np.expm1(model.predict(row)[0])
-    st.success(f"Estimated price: ${price:,.0f}")
+    st.success(f"Estimated price: ₹{prediction:,.2f}")
     st.caption("This is an estimate from a machine learning model, not a professional valuation.")
