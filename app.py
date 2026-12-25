@@ -7,7 +7,7 @@ st.set_page_config(page_title="House Price Predictor", page_icon="🏠")
 
 @st.cache_resource
 def load_model():
-    return joblib.load("house_model.pkl")
+    return joblib.load("house_model (2).pkl")
 
 artifact = load_model()
 model = artifact["model"]
